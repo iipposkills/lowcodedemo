@@ -1047,33 +1047,92 @@ div.plot-container.plotly svg.main-svg {
 .anvil-spinner {
     --anvil-spinner-bg: %color:Surface Variant%;
 }
-.toggle {
-  width: 60px;
-  height: 30px;
-  background-color: #ccc;
-  border-radius: 30px;
-  position: relative;
+/* Koko sivun tausta */
+.login-background {
+  height: 100vh;
+  background: linear-gradient(135deg, #2f3e46, #52796f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Keskikortti */
+.login-card {
+  width: 340px;
+  padding: 35px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* Otsikko */
+.login-title {
+  color: #ffffff;
+  font-size: 30px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Inputit */
+.login-input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(0,0,0,0.3);
+  color: white;
+  font-size: 14px;
+}
+
+.login-input::placeholder {
+  color: #d0d0d0;
+}
+
+/* Päänappi */
+.login-button {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  background: #3a86ff;
+  color: white;
+  font-size: 15px;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: 0.2s;
 }
 
-.toggle::after {
-  content: "";
-  width: 26px;
-  height: 26px;
-  background-color: black;
-  border-radius: 50%;
-  position: absolute;
-  top: 2px;
-  left: 2px;
-  transition: transform 0.3s ease;
+.login-button:hover {
+  background: #2f6fd6;
 }
 
-/* ON STATE */
-.toggle.on {
-  background-color: #4cd964;
+/* Linkki */
+.login-link {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #a8cfff;
+  cursor: pointer;
 }
 
-.toggle.on::after {
-  transform: translateX(30px);
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Rekisteröinti nappi */
+.register-button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 30px;
+  border-radius: 10px;
+  border: none;
+  background: #e9ecef;
+  color: #333;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  background: #dfe3e6;
 }

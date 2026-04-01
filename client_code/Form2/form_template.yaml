@@ -1,0 +1,29 @@
+components: []
+container:
+  properties:
+    html: |-
+      <div class="login-background">
+        <div class="login-card">
+
+          <div class="login-title">Kirjaudu</div>
+
+          <input class="login-input" placeholder="Käyttäjätunnus" anvil-name="username_box">
+
+          <input type="password" class="login-input" placeholder="Salasana" anvil-name="password_box">
+
+          <button class="login-button" anvil-name="login_btn">
+            Kirjaudu sisään
+          </button>
+
+          <div class="login-link" anvil-name="forgot_link">
+            Unohditko salasanasi?
+          </div>
+
+          <button class="register-button" anvil-name="register_btn">
+            Rekisteröidy
+          </button>
+
+        </div>
+      </div>
+  type: HtmlTemplate
+is_package: true
