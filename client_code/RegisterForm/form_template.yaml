@@ -1,10 +1,6 @@
 components: []
 container:
   properties:
-    html: |-
-      <center style="font-style:italic; color:#888; margin: 3em;">
-        (Insert your custom HTML here)
-      </center>
-      <div anvil-slot="default"></div>
+    html: "<div class=\"login-background\">\n  <div class=\"login-card\">\n\n    <div class=\"login-title\">Rekisteröidy</div>\n\n    <input \n      class=\"login-input\" \n      placeholder=\"Käyttäjätunnus\" \n      anvil-name=\"username_box\"\n      >\n\n    <input \n      class=\"login-input\" \n      placeholder=\"Sähköposti\" \n      anvil-name=\"email_box\"\n      >\n\n    <input \n      type=\"password\" \n      class=\"login-input\" \n      placeholder=\"Salasana\" \n      anvil-name=\"password_box\"\n      >\n\n    <input \n      type=\"password\" \n      class=\"login-input\" \n      placeholder=\"Vahvista salasana\" \n      anvil-name=\"confirm_box\"\n      >\n\n    <button \n      type=\"button\"\n      class=\"login-button\"\n      onclick=\"anvil.call(this, 'register_click')\">\n      Luo tili\n    </button>\n\n    <button \n      type=\"button\"\n      class=\"login-link\"\n      style=\"background:none;border:none;padding:0;\"\n      onclick=\"anvil.call(this, 'back_click')\">\n      Onko sinulla jo tili? Kirjaudu\n    </button>\n\n  </div>\n</div>"
   type: HtmlTemplate
 is_package: true

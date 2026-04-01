@@ -1047,7 +1047,7 @@ div.plot-container.plotly svg.main-svg {
 .anvil-spinner {
     --anvil-spinner-bg: %color:Surface Variant%;
 }
-/* Koko sivun tausta */
+
 .login-background {
   height: 100vh;
   background: linear-gradient(135deg, #2f3e46, #52796f);
@@ -1056,7 +1056,7 @@ div.plot-container.plotly svg.main-svg {
   align-items: center;
 }
 
-/* Keskikortti */
+
 .login-card {
   width: 340px;
   padding: 35px;
@@ -1067,7 +1067,7 @@ div.plot-container.plotly svg.main-svg {
   text-align: center;
 }
 
-/* Otsikko */
+
 .login-title {
   color: #ffffff;
   font-size: 30px;
@@ -1075,7 +1075,7 @@ div.plot-container.plotly svg.main-svg {
   font-weight: 600;
 }
 
-/* Inputit */
+
 .login-input {
   width: 100%;
   padding: 13px;
@@ -1092,7 +1092,7 @@ div.plot-container.plotly svg.main-svg {
   color: #d0d0d0;
 }
 
-/* Päänappi */
+
 .login-button {
   width: 100%;
   padding: 13px;
@@ -1109,7 +1109,7 @@ div.plot-container.plotly svg.main-svg {
   background: #2f6fd6;
 }
 
-/* Linkki */
+
 .login-link {
   margin-top: 12px;
   font-size: 13px;
@@ -1121,7 +1121,7 @@ div.plot-container.plotly svg.main-svg {
   text-decoration: underline;
 }
 
-/* Rekisteröinti nappi */
+
 .register-button {
   width: 100%;
   padding: 11px;

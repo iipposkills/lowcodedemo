@@ -33,8 +33,8 @@ dependencies:
 - dep_id: dep_oqr2ci46svfgcp
   resolution_hints: {app_id: C6ZZPAPN4YYF5NVJ, name: Anvil Extras, package_name: anvil_extras}
   version: {version_tag: v3.6.2}
-name: Tutorial App 1
-package_name: Tutorial_App_1
+name: LowCodeDemo
+package_name: LowCodeDemo
 renamed: true
 runtime_options:
   client_version: '3'
