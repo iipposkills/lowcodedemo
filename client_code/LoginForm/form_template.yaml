@@ -1,0 +1,6 @@
+components: []
+container:
+  properties:
+    html: "<div class=\"login-background\">\n  <div class=\"login-card\">\n\n    <div class=\"login-title\">Kirjaudu</div>\n\n    <input \n      class=\"login-input\" \n      placeholder=\"Käyttäjätunnus\" \n      anvil-name=\"username_box\"\n      >\n\n    <input \n      type=\"password\" \n      class=\"login-input\" \n      placeholder=\"Salasana\" \n      anvil-name=\"password_box\"\n      >\n\n    <button \n      type=\"button\"\n      class=\"login-button\" \n      anvil-name=\"login_btn\">\n      Kirjaudu sisään\n    </button>\n\n    <div \n      class=\"login-link\"\n      style=\"cursor:pointer;\"\n      anvil-name=\"forgot_link\">\n      Unohditko salasanasi?\n    </div>\n\n    <button \n      type=\"button\"\n      class=\"register-button\" \n      anvil-name=\"register_btn\">\n      Rekisteröidy\n    </button>\n\n  </div>\n</div>"
+  type: HtmlTemplate
+is_package: true
