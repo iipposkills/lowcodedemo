@@ -1047,3 +1047,33 @@ div.plot-container.plotly svg.main-svg {
 .anvil-spinner {
     --anvil-spinner-bg: %color:Surface Variant%;
 }
+.toggle {
+  width: 60px;
+  height: 30px;
+  background-color: #ccc;
+  border-radius: 30px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.toggle::after {
+  content: "";
+  width: 26px;
+  height: 26px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+}
+
+/* ON STATE */
+.toggle.on {
+  background-color: #4cd964;
+}
+
+.toggle.on::after {
+  transform: translateX(30px);
+}
